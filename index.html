@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ember & Oak — Wood-Fired Kitchen</title>
+<meta name="description" content="Ember & Oak is a wood-fired kitchen serving slow-cooked, fire-forward dishes in an intimate evening setting.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<header class="site-header" id="siteHeader">
+  <nav class="navbar">
+    <a href="#home" class="brand">Ember <span class="brand-amp">&</span> Oak</a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="nav-link active-link">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#menu" class="nav-link">Menu</a></li>
+      <li><a href="#gallery" class="nav-link">Gallery</a></li>
+      <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+      <li><a href="#contact" class="nav-link">Reserve</a></li>
+    </ul>
+
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+</header>
+
+<!-- ============ HOME / HERO ============ -->
+<section class="hero" id="home">
+  <div class="hero-embers" aria-hidden="true">
+    <span></span><span></span><span></span><span></span><span></span><span></span>
+  </div>
+  <div class="hero-inner">
+    <p class="eyebrow">Wood-fired · Est. 2016 · Open evenings only</p>
+    <h1 class="hero-title">Everything here<br>touches the fire.</h1>
+    <p class="hero-sub">A single oak-fed oven, a short menu, and a room built for slow evenings. Ember & Oak cooks the way kitchens did before gas lines — smoke, patience, and one heat source for everything on the plate.</p>
+    <div class="hero-actions">
+      <a href="#contact" class="btn btn-primary">Reserve a table</a>
+      <a href="#menu" class="btn btn-ghost">See the menu</a>
+    </div>
+  </div>
+  <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+    <span class="scroll-cue-line"></span>
+  </a>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="about" id="about">
+  <div class="section-inner about-grid">
+    <div class="about-media">
+      <div class="about-media-frame">
+        <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?q=80&w=1200&auto=format&fit=crop" alt="Chef tending an open wood fire in the kitchen" loading="lazy">
+      </div>
+      <div class="about-media-tag">One oven.<br>No shortcuts.</div>
+    </div>
+    <div class="about-copy">
+      <p class="eyebrow">About the kitchen</p>
+      <h2 class="section-title">Cooked over oak, from four in the afternoon.</h2>
+      <p>The fire gets lit at four. By the time the doors open, the coals have settled into the steady, even heat that everything on our menu depends on — the bread, the vegetables, the whole fish, the coffee that finishes the last course.</p>
+      <p>We keep the room small on purpose. Sixteen tables, one seating rhythm, and a kitchen you can see from almost anywhere you sit. Nothing is plated to be photographed; it's plated to be eaten while it's still doing what fire does.</p>
+      <div class="about-stats">
+        <div class="stat">
+          <span class="stat-num">1</span>
+          <span class="stat-label">wood-fired oven</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">16</span>
+          <span class="stat-label">tables, no more</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">9yrs</span>
+          <span class="stat-label">same address</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MENU / SERVICES ============ -->
+<section class="menu" id="menu">
+  <div class="section-inner">
+    <p class="eyebrow center">The menu</p>
+    <h2 class="section-title center">Short by design, changed by season.</h2>
+    <div class="menu-grid">
+
+      <article class="menu-card">
+        <div class="menu-card-img" style="background-image:url('https://images.unsplash.com/photo-1432139555190-58524dae6a55?q=80&w=800&auto=format&fit=crop')"></div>
+        <div class="menu-card-body">
+          <div class="menu-card-top">
+            <h3>Live-Fire Starters</h3>
+            <span class="menu-price">from $14</span>
+          </div>
+          <p>Charred flatbread, smoked butter, embered vegetables pulled straight from the coals.</p>
+        </div>
+      </article>
+
+      <article class="menu-card">
+        <div class="menu-card-img" style="background-image:url('https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=800&auto=format&fit=crop')"></div>
+        <div class="menu-card-body">
+          <div class="menu-card-top">
+            <h3>Whole Oven Mains</h3>
+            <span class="menu-price">from $32</span>
+          </div>
+          <p>Whole fish, slow lamb shoulder, and a rotating cut of beef finished over open flame.</p>
+        </div>
+      </article>
+
+      <article class="menu-card">
+        <div class="menu-card-img" style="background-image:url('https://images.unsplash.com/photo-1467003909585-2f8a72700288?q=80&w=800&auto=format&fit=crop')"></div>
+        <div class="menu-card-body">
+          <div class="menu-card-top">
+            <h3>Ash & Root Sides</h3>
+            <span class="menu-price">from $9</span>
+          </div>
+          <p>Roots buried in embers, greens wilted over the grate, grains finished in the drippings.</p>
+        </div>
+      </article>
+
+      <article class="menu-card">
+        <div class="menu-card-img" style="background-image:url('https://images.unsplash.com/photo-1551024506-0bccd828d307?q=80&w=800&auto=format&fit=crop')"></div>
+        <div class="menu-card-body">
+          <div class="menu-card-top">
+            <h3>Fireside Sweets</h3>
+            <span class="menu-price">from $11</span>
+          </div>
+          <p>Custards set near the cooling oven, fruit blistered on the grill, coffee poured tableside.</p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section class="gallery" id="gallery">
+  <div class="section-inner">
+    <p class="eyebrow center">Inside the room</p>
+    <h2 class="section-title center">A few evenings, in pictures.</h2>
+  </div>
+  <div class="gallery-track">
+    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=900&auto=format&fit=crop" alt="Dining room lit warmly at night" loading="lazy"></div>
+    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=900&auto=format&fit=crop" alt="Wood fired oven with glowing coals" loading="lazy"></div>
+    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?q=80&w=900&auto=format&fit=crop" alt="Plated dish with charred vegetables" loading="lazy"></div>
+    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?q=80&w=900&auto=format&fit=crop" alt="Chef plating a dish in the open kitchen" loading="lazy"></div>
+    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?q=80&w=900&auto=format&fit=crop" alt="Bar seating facing the wood fire" loading="lazy"></div>
+    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=900&auto=format&fit=crop" alt="Close up of grilled bread over embers" loading="lazy"></div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section class="testimonials" id="testimonials">
+  <div class="section-inner">
+    <p class="eyebrow center">What guests say</p>
+    <h2 class="section-title center">Reviews from the sixteen tables.</h2>
+    <div class="testimonial-grid">
+
+      <blockquote class="testimonial-card">
+        <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+        <p>Every dish tasted like it had somewhere specific it needed to be — the lamb especially. This is not a restaurant that plates for a photo, and I mean that as the highest compliment.</p>
+        <footer>
+          <span class="t-name">Naila R.</span>
+          <span class="t-role">Regular, Thursday seating</span>
+        </footer>
+      </blockquote>
+
+      <blockquote class="testimonial-card testimonial-offset">
+        <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+        <p>The whole fish was the best thing I've eaten this year. Small room, no rush, and you can watch the fire the entire time. Booked again before we'd finished dessert.</p>
+        <footer>
+          <span class="t-name">Ahmed K.</span>
+          <span class="t-role">First-time guest</span>
+        </footer>
+      </blockquote>
+
+      <blockquote class="testimonial-card">
+        <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+        <p>Sixteen tables means every table matters, and it shows. Service felt like being hosted, not served. The embered vegetables alone are worth the trip.</p>
+        <footer>
+          <span class="t-name">Sana M.</span>
+          <span class="t-role">Local food writer</span>
+        </footer>
+      </blockquote>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact" id="contact">
+  <div class="section-inner contact-grid">
+    <div class="contact-copy">
+      <p class="eyebrow">Reservations</p>
+      <h2 class="section-title">Sixteen tables. Book ahead.</h2>
+      <p>We seat one rhythm a night — early and late. Tell us the date and party size and we'll hold the closest table we have, or reach us directly below.</p>
+      <ul class="contact-details">
+        <li><strong>Address</strong><span>42 Kiln Street, Old Town</span></li>
+        <li><strong>Hours</strong><span>Tue&ndash;Sun, 5:00pm &ndash; 11:00pm</span></li>
+        <li><strong>Phone</strong><span>(021) 555-0148</span></li>
+      </ul>
+    </div>
+
+    <form class="contact-form" id="contactForm" novalidate>
+      <div class="form-row">
+        <div class="form-field">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required placeholder="Your full name">
+          <span class="field-error" id="nameError"></span>
+        </div>
+        <div class="form-field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required placeholder="you@example.com">
+          <span class="field-error" id="emailError"></span>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-field">
+          <label for="date">Date</label>
+          <input type="date" id="date" name="date" required>
+          <span class="field-error" id="dateError"></span>
+        </div>
+        <div class="form-field">
+          <label for="guests">Guests</label>
+          <select id="guests" name="guests" required>
+            <option value="">Select</option>
+            <option>1–2</option>
+            <option>3–4</option>
+            <option>5–6</option>
+            <option>7+</option>
+          </select>
+          <span class="field-error" id="guestsError"></span>
+        </div>
+      </div>
+      <div class="form-field">
+        <label for="message">Message (optional)</label>
+        <textarea id="message" name="message" rows="4" placeholder="Allergies, occasions, seating preference..."></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary btn-block">Request reservation</button>
+      <p class="form-success" id="formSuccess" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="section-inner footer-grid">
+    <div class="footer-brand">
+      <a href="#home" class="brand">Ember <span class="brand-amp">&</span> Oak</a>
+      <p>A wood-fired kitchen, one oven, sixteen tables.</p>
+    </div>
+    <div class="footer-links">
+      <h4>Explore</h4>
+      <a href="#about">About</a>
+      <a href="#menu">Menu</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#testimonials">Testimonials</a>
+    </div>
+    <div class="footer-links">
+      <h4>Visit</h4>
+      <a href="#contact">Reservations</a>
+      <a href="tel:+10215550148">(021) 555-0148</a>
+      <a href="mailto:hello@emberandoak.example">hello@emberandoak.example</a>
+    </div>
+    <div class="footer-social">
+      <h4>Follow</h4>
+      <div class="social-row">
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="Facebook">FB</a>
+        <a href="#" aria-label="X / Twitter">X</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; <span id="year"></span> Ember & Oak. All rights reserved.</p>
+  </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">&uarr;</button>
+
+<script src="script.js"></script>
+</body>
+</html>
